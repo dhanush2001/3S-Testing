@@ -5,6 +5,8 @@
 
 ## This fork: a diffusion-model generator (Fall 2025)
 
+**You're on the `ddpm` branch**, which holds all of this work. `main` keeps the original authors' code.
+
 A team project (Fall 2025) by Dhanush Kankanala, [@YashwanthMedapati](https://github.com/YashwanthMedapati) and Shyam Kannan.
 The original 3S-Testing code below builds synthetic test sets with a GAN (CTGAN). **We added a diffusion-model generator
 (DDPM, through synthcity) alongside it, and compared the two.** Dhanush wrote the DDPM notebooks, models and results:
