@@ -160,3 +160,5 @@ cython_debug/
 #.idea/
 
 # specific
+.DS_Store
+*.rerun.ipynb
